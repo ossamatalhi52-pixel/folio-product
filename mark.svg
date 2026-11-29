@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs><linearGradient id="gold" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#36edfa"/><stop offset="1" stop-color="#2c75fb"/></linearGradient></defs>
+  <rect width="40" height="40" rx="10" fill="url(#gold)"/>
+  <path d="m20 8.5 11.5 6.6L20 21.7 8.5 15.1 20 8.5Z" fill="#061831"/>
+  <path d="m9 20 11 6.3L31 20M9 25l11 6.4L31 25" fill="none" stroke="#061831" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

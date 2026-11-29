@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Folio opens with five demo clients, active projects, and billing totals.
+
+00:00:06.000 --> 00:00:15.000
+In Clients, add a name, company, email, and contract value.
+
+00:00:15.000 --> 00:00:24.000
+In Projects, link the work to the client and enter the budget and deadline.
+
+00:00:24.000 --> 00:00:34.000
+Create an invoice for the client. Enter the description, amount, and due date.
+
+00:00:34.000 --> 00:00:42.000
+Select Print / PDF in the invoice preview to print or save the invoice.
+
+00:00:42.000 --> 00:00:49.000
+Select Mark as paid to record the payment.
+
+00:00:49.000 --> 00:00:54.000
+Overview adds the $1,250 payment to total revenue automatically.
